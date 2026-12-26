@@ -1,0 +1,23 @@
+scripts/package-chart.sh
+  89cbfb4f839ef455 19-20,24-28,41-45,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.4",
+  "base_commit_sha": "504f4bfed475c449d526b24ae87063344a7e124c",
+  "prompts": {
+    "89cbfb4f839ef455": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c941513b-a6ca-42f8-91ca-ff2f5a261fce",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Vit Spinka <vit.spinka@fivetran.com>",
+      "messages": [],
+      "total_additions": 16,
+      "total_deletions": 6,
+      "accepted_lines": 13,
+      "overriden_lines": 0
+    }
+  }
+}
