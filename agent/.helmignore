@@ -1,3 +1,4 @@
-values.dev.yaml
-values.qa.yaml
-values.staging.yaml
+# Do not run helm on this folder directly: use scripts/package-chart.sh.
+# It packages a copy of agent/ with values.*.yaml as the only ignore rule,
+# and fails if the package holds a file not in scripts/chart-allowlist.txt.
+*

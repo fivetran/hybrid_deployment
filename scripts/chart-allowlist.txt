@@ -1,0 +1,11 @@
+# Files allowed in the hybrid-deployment-agent chart package, as globs relative to agent/.
+# scripts/package-chart.sh fails on any other file, so a new file in agent/ must be added here.
+# Local values.*.yaml overrides are left out silently: the script packages a copy of agent/ that ignores them.
+.gitignore
+.helmignore
+Chart.yaml
+README.md
+values.yaml
+values.schema.json
+templates/_helpers.tpl
+templates/*.yaml
